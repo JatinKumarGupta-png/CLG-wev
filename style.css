@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html ,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #222;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.container{
+    background-color: rgba(17, 17, 211, 0.816);
+   
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 0px red;
+    animation:  rotate 10s linear infinite;
+    animation-play-state: running;
+  
+    color: azure;
+    
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background-color: #eed3d3;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    background-color: #8f6464;
+}
+.container:hover{
+    animation: none;
+    transition: rotate(0deg);
+    box-shadow: 0 0 10px red;
+      border: 1px solid whitesmoke;
+    background:  conic-gradient(rgb(177, 58, 58),rgb(197, 44, 156),rgb(58, 56, 183),rgba(193, 88, 88, 0.928)) border-box;;
+}
+#otpBox{
+    display: none;
+}
+@keyframes rotate {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(180deg);
+    }
+    
+}
